@@ -5,8 +5,6 @@ import { Box, ButtonBase } from "@mui/material";
 import { styled } from "@mui/material/styles";
 import ProductCard from "../product/ProductCard";
 
-import expImg from "../../assets/home_hero.jpg"; 
-
 const PaginationDot = styled(ButtonBase)<{ active?: boolean }>(({active })  => ({
   width: active ? 24 : 10,
   height: 10,

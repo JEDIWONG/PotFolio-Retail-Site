@@ -1,7 +1,25 @@
 import { AddRounded, RemoveRounded, DeleteOutlineRounded } from "@mui/icons-material";
 import { Button, IconButton } from "@mui/material";
 
-const ProductCartItem = ({ item, onQuantityChange, onRemove }) => {
+interface CartItem {
+    id: number;
+    name: string;
+    price: number;
+    image: string;
+    quantity: number;
+}
+
+interface ProductCartItemProps {
+    item: CartItem;
+    onQuantityChange: (id: number, amount: number) => void;
+    onRemove: (id: number) => void;
+}
+
+const ProductCartItem = ({
+    item,
+    onQuantityChange,
+    onRemove
+}: ProductCartItemProps) => {
     return (
         <div className="flex flex-col sm:flex-row items-center gap-5 p-5 ">
 

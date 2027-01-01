@@ -1,6 +1,5 @@
 // import footerImg from "../../assets/footer.jpg";
 import { Button, IconButton, InputAdornment, TextField } from "@mui/material";
-import expImg from "../../assets/home_hero.jpg";
 import { ArrowForwardRounded, FacebookRounded, Instagram, WhatsApp } from "@mui/icons-material";
 
 const Footer = () => {

@@ -1,4 +1,13 @@
-const usageTips = {
+interface UsageTip {
+    title: string;
+    desc: string;
+}
+
+interface PlantingTipSectionProps {
+    categoryIds?: number[];
+}
+
+const usageTips: Record<number, UsageTip[]> = {
     1: [
         {
             title: "Soil Preparation",
@@ -76,7 +85,9 @@ const usageTips = {
     ]
 };
 
-const PlantingTipSection = ({ categoryIds = [] }) => {
+const PlantingTipSection = ({
+    categoryIds = []
+}: PlantingTipSectionProps) => {
 
     const tips = categoryIds
         .map((id) => usageTips[id])

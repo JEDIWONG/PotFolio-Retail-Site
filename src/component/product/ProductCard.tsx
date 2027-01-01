@@ -2,7 +2,22 @@ import { ArrowCircleRightRounded } from "@mui/icons-material";
 import { useState } from "react";
 import { useNavigate } from "react-router";
 
-const ProductCard = ({ id, title, desc, price, img }) => {
+interface ProductCardProps {
+  id: number;
+  title: string;
+  desc: string;
+  price: number;
+  img: string;
+}
+
+const ProductCard = ({
+  id,
+  title,
+  desc,
+  price,
+  img
+}: ProductCardProps) => {
+
   const [active, setActive] = useState(false);
   const navigate = useNavigate();
 

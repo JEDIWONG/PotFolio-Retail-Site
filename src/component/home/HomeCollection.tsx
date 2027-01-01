@@ -1,9 +1,14 @@
 import { ArrowCircleRightRounded } from "@mui/icons-material";
 import products from "../../data/products.json";
 import { useState } from "react";
-import expImg from "../../assets/home_hero.jpg"
 
-const CollectionCard = ({ title, desc, img }) => {
+interface CollectionCardProps {
+  title: string;
+  desc: string;
+  img: string;
+}
+
+const CollectionCard = ({ title, desc, img }: CollectionCardProps) => {
     const [active, setActive] = useState(false);
   
     return (

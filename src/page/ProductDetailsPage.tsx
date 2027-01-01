@@ -1,36 +1,41 @@
 import { useParams } from "react-router";
 import products from "../data/products.json";
 import { Button, IconButton } from "@mui/material";
-import { AddRounded, LightModeRounded, RemoveRounded, WaterDropRounded, YardRounded } from "@mui/icons-material";
+import { AddRounded, RemoveRounded } from "@mui/icons-material";
 import { useState } from "react";
 import categories from "../data/categories.json";
 import ProductGallery from "../component/product/ProductGallery";
 import RelatedProductList from "../component/product/RelatedProductList";
 import PlantOverviewSection from "../component/product/PlantOverviewSection";
 import PlantingTipSection from "../component/product/PlantingTipSection";
+import type { CartItem } from "../types/CartItem";
+import type { Product } from "../types/Product";
 
 const ProductDetailsPage = () => {
     const { id } = useParams();
+    const [quantity, setQuantity] = useState<number>(1);
 
     const product = products.find(
         (product) => product.id === Number(id)
-    );
+    ) as Product | undefined;
 
     if (!product) {
         return <div className="p-10">Product not found.</div>;
     }
 
-    const [quantity, setQuantity] = useState(1);
-    
     const handleAddToCart = () => {
-        const existingCart = JSON.parse(localStorage.getItem("cart")) || [];
-    
+        const savedCart = localStorage.getItem("cart");
+
+        const existingCart: CartItem[] = savedCart
+            ? JSON.parse(savedCart) as CartItem[]
+            : [];
+
         const existingProduct = existingCart.find(
             (item) => item.id === product.id
         );
-    
-        let updatedCart;
-    
+
+        let updatedCart: CartItem[];
+
         if (existingProduct) {
             updatedCart = existingCart.map((item) =>
                 item.id === product.id
@@ -45,11 +50,11 @@ const ProductDetailsPage = () => {
                     name: product.name,
                     price: product.price,
                     image: product.image,
-                    quantity: quantity,
+                    quantity,
                 },
             ];
         }
-    
+
         localStorage.setItem("cart", JSON.stringify(updatedCart));
     };
 

@@ -1,7 +1,14 @@
 import products from "../../data/products.json";
+import type { Product } from "../../types/Product";
 import ProductCard from "./ProductCard";
 
-const RelatedProductList = ({ currentProduct }) => {
+interface RelatedProductListProps {
+    currentProduct: Product;
+}
+
+const RelatedProductList = ({
+    currentProduct
+}: RelatedProductListProps) => {
 
     const relatedProducts = products.filter((product) =>
         product.id !== currentProduct.id &&

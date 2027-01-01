@@ -3,18 +3,20 @@ import ProductCartItem from "../component/cart/ProductCartItem";
 import ProductCartSummary from "../component/cart/ProductCartSummary";
 import { LocalShippingRounded, SecurityRounded } from "@mui/icons-material";
 import { Divider } from "@mui/material";
+import type { CartItem } from "../types/CartItem";
 
 const CartPage = () => {
-    const [cart, setCart] = useState(() => {
-        return JSON.parse(localStorage.getItem("cart")) || [];
+    const [cart, setCart] = useState<CartItem[]>(() => {
+        const savedCart = localStorage.getItem("cart");
+        return savedCart ? JSON.parse(savedCart) as CartItem[] : [];
     });
 
-    const updateCart = (updatedCart) => {
+    const updateCart = (updatedCart: CartItem[]) => {
         setCart(updatedCart);
         localStorage.setItem("cart", JSON.stringify(updatedCart));
     };
 
-    const handleQuantityChange = (id, amount) => {
+    const handleQuantityChange = (id: number, amount: number) => {
         const updatedCart = cart.map((item) =>
             item.id === id
                 ? { ...item, quantity: Math.max(1, item.quantity + amount) }
@@ -24,7 +26,7 @@ const CartPage = () => {
         updateCart(updatedCart);
     };
 
-    const handleRemoveItem = (id) => {
+    const handleRemoveItem = (id: number) => {
         const updatedCart = cart.filter((item) => item.id !== id);
         updateCart(updatedCart);
     };

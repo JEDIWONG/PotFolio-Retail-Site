@@ -1,7 +1,12 @@
 import { useState } from "react";
 
-const ProductGallery = ({ image, name }) => {
-    const [selectedImage, setSelectedImage] = useState(0);
+interface ProductGalleryProps {
+    image: string;
+    name: string;
+}
+
+const ProductGallery = ({ image, name }: ProductGalleryProps) => {
+    const [selectedImage, setSelectedImage] = useState<number>(0);
 
     const images = [image, image, image, image];
 

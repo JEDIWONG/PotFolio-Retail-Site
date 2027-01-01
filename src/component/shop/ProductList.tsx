@@ -39,7 +39,7 @@ const ProductList = () => {
                 <Pagination
                     count={totalPages}
                     page={page}
-                    onChange={(event, value) => setPage(value)}
+                    onChange={(_event, value) => setPage(value)}
                     shape="rounded"
                     color="standard"
                     sx={{

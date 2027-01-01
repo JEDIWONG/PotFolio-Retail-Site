@@ -1,9 +1,35 @@
 import { useState } from "react";
 import categories from "../../data/categories.json";
-import expImg from "../../assets/home_hero.jpg"; 
 import { ArrowCircleRightRounded} from "@mui/icons-material";
 
-const CategoryBar = ({ categories, selected, onSelect }) => {
+interface Subcategory {
+  id: number;
+  title: string;
+  desc: string;
+  image: string;
+}
+
+interface Category {
+  id: number;
+  name: string;
+  subcategories: Subcategory[];
+}
+
+interface CategoryBarProps {
+  categories: Category[];
+  selected: number;
+  onSelect: (id: number) => void;
+}
+
+interface CategoryCardProps {
+  category: Subcategory;
+}
+
+const CategoryBar = ({
+  categories,
+  selected,
+  onSelect
+}: CategoryBarProps) => {
   return (
     <div className="flex overflow-x-auto pb-2 justify-between">
         <div className="flex gap-4">
@@ -31,7 +57,7 @@ const CategoryBar = ({ categories, selected, onSelect }) => {
   );
 };
 
-const CategoryCard = ({ category }) => {
+const CategoryCard = ({ category }: CategoryCardProps) => {
     const [active, setActive] = useState(false);
 
     return (
@@ -74,8 +100,7 @@ const CategoryCard = ({ category }) => {
             </div>
 
             
-        </div>
-    );
+        </div>    );
 };
   
 const HomeProductCategorySection = () => {

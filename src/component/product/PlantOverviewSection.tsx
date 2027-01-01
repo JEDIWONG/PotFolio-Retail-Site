@@ -3,8 +3,21 @@ import {
     LightModeRounded,
     YardRounded
 } from "@mui/icons-material";
+import type { SvgIconProps } from "@mui/material";
+import type { ComponentType } from "react";
 
-const productSpecs = {
+interface ProductSpec {
+    label: string;
+    value: string;
+    icon?: ComponentType<SvgIconProps>;
+    color?: string;
+}
+
+interface ProductOverviewSectionProps {
+    categoryIds?: number[];
+}
+
+const productSpecs: Record<number, ProductSpec[]> = {
     1: [
         {
             label: "Water",
@@ -102,7 +115,9 @@ const productSpecs = {
     ]
 };
 
-const ProductOverviewSection = ({ categoryIds = [] }) => {
+const ProductOverviewSection = ({
+    categoryIds = []
+}: ProductOverviewSectionProps) => {
 
     const specs = categoryIds
         .map((id) => productSpecs[id])

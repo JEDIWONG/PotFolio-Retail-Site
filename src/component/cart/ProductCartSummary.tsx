@@ -1,6 +1,8 @@
+interface ProductCartSummaryProps {
+    subtotal: number;
+}
 
-
-const ProductCartSummary = ({ subtotal }) => {
+const ProductCartSummary = ({ subtotal }: ProductCartSummaryProps) => {
 
     var shippingFees = 5;
 

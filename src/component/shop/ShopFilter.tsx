@@ -19,12 +19,23 @@ import {
 import categories from "../../data/categories.json";
 import products from "../../data/products.json";
 
-const ShopFilter = ({ onApply }) => {
+interface ShopFilters {
+    categoryId: number[];
+    subcategoryId: number[];
+    minPrice: number;
+    maxPrice: number;
+}
+
+interface ShopFilterProps {
+    onApply?: (filters: ShopFilters) => void;
+}
+
+const ShopFilter = ({ onApply }: ShopFilterProps) => {
     const [open, setOpen] = useState(false);
 
-    const [selectedCategory, setSelectedCategory] = useState([]);
-    const [selectedSubcategory, setSelectedSubcategory] = useState([]);
-    const [priceRange, setPriceRange] = useState([0, 200]);
+    const [selectedCategory, setSelectedCategory] = useState<number[]>([]);
+    const [selectedSubcategory, setSelectedSubcategory] = useState<number[]>([]);
+    const [priceRange, setPriceRange] = useState<number[]>([0, 200]);
 
     const [showAllCategories, setShowAllCategories] = useState(false);
     const [showAllSubcategories, setShowAllSubcategories] = useState(false);
@@ -258,7 +269,11 @@ const ShopFilter = ({ onApply }) => {
 
                         <Slider
                             value={priceRange}
-                            onChange={(e, value) => setPriceRange(value)}
+                            onChange={(_, value) => {
+                                if (Array.isArray(value)) {
+                                    setPriceRange(value);
+                                }
+                            }}
                             valueLabelDisplay="auto"
                             min={0}
                             max={200}
