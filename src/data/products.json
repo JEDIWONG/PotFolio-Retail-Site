@@ -1,0 +1,103 @@
+
+[
+    {
+      "id": 1001,
+      "name": "Monstera Deliciosa",
+      "desc": "A tropical statement plant featuring iconic split leaves. Perfect for bright indoor spaces.",
+      "price": 89.9,
+      "image": "https://res.cloudinary.com/dhpy86dt4/image/upload/v1797934435/premium_photo-1665408511551-525a24a75ac5_kv3a6t.avif",
+      "categoryIds": [1],
+      "subcategoryIds": [101, 103],
+      "stock": 25,
+      "isFeatured": true
+    },
+    {
+      "id": 1002,
+      "name": "Snake Plant",
+      "desc": "A hardy low-maintenance plant that thrives in indoor environments with minimal care.",
+      "price": 45.0,
+      "image": "https://res.cloudinary.com/dhpy86dt4/image/upload/v1797934685/photo-1687552212914-03a30c82053c_t78ucj.avif",
+      "categoryIds": [1],
+      "subcategoryIds": [101, 103],
+      "stock": 40,
+      "isFeatured": true
+    },
+    {
+      "id": 1003,
+      "name": "Peace Lily",
+      "desc": "An elegant indoor plant with lush green leaves and beautiful white blooms.",
+      "price": 59.9,
+      "image": "https://images.unsplash.com/photo-1593691509543-c55fb32d8de5?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "categoryIds": [1],
+      "subcategoryIds": [102],
+      "stock": 18,
+      "isFeatured": false
+    },
+    {
+      "id": 1004,
+      "name": "Bougainvillea",
+      "desc": "A vibrant flowering outdoor plant that brings colour to gardens and balconies.",
+      "price": 35.0,
+      "image": "https://plus.unsplash.com/premium_photo-1689371089326-938a184aaf3a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "categoryIds": [2],
+      "subcategoryIds": [202],
+      "stock": 30,
+      "isFeatured": true
+    },
+    {
+      "id": 1005,
+      "name": "Golden Pothos",
+      "desc": "A versatile trailing plant suitable for shelves, hanging baskets, and green walls.",
+      "price": 29.9,
+      "image": "https://images.unsplash.com/photo-1775402962231-6b7e102acb99?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "categoryIds": [1, 2],
+      "subcategoryIds": [103, 203],
+      "stock": 50,
+      "isFeatured": true
+    },
+    {
+      "id": 1006,
+      "name": "Ceramic Minimalist Pot",
+      "desc": "A modern ceramic planter designed to complement contemporary interiors.",
+      "price": 39.9,
+      "image": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "categoryIds": [3],
+      "subcategoryIds": [301, 303],
+      "stock": 60,
+      "isFeatured": false
+    },
+    {
+      "id": 1007,
+      "name": "Hanging Planter Basket",
+      "desc": "A stylish hanging planter perfect for trailing plants and compact spaces.",
+      "price": 25.0,
+      "image": "https://plus.unsplash.com/premium_photo-1674237276510-6741fd42516f?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "categoryIds": [3],
+      "subcategoryIds": [302],
+      "stock": 35,
+      "isFeatured": true
+    },
+    {
+      "id": 1008,
+      "name": "Organic Compost Fertilizer",
+      "desc": "Natural organic compost to improve soil quality and support healthy plant growth.",
+      "price": 18.9,
+      "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "categoryIds": [4],
+      "subcategoryIds": [401, 403],
+      "stock": 100,
+      "isFeatured": false
+    },
+    {
+      "id": 1009,
+      "name": "Liquid Plant Nutrient",
+      "desc": "A concentrated liquid fertilizer suitable for regular feeding of indoor and outdoor plants.",
+      "price": 22.9,
+      "image": "https://images.unsplash.com/photo-1578582627917-171e5f70a5cc?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "categoryIds": [4],
+      "subcategoryIds": [402],
+      "stock": 75,
+      "isFeatured": true
+    }
+  ]
+  

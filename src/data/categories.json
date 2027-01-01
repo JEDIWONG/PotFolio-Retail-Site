@@ -1,0 +1,93 @@
+[
+    {
+      "id": 1,
+      "name": "Indoor Plants",
+      "subcategories": [
+        {
+          "id": 101,
+          "title": "Low-Light Plants",
+          "desc": "Beautiful plants that thrive in low-light indoor spaces.",
+          "image": "https://plus.unsplash.com/premium_photo-1722859283040-94abb9e01fcb?q=80&w=732&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        },
+        {
+          "id": 102,
+          "title": "Air-Purifying Plants",
+          "desc": "Bring freshness and greenery into your home.",
+          "image": "https://images.unsplash.com/photo-1592150621744-aca64f48394a?q=80&w=1491&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        },
+        {
+          "id": 103,
+          "title": "Easy-Care Plants",
+          "desc": "Perfect greenery for beginners and busy plant lovers.",
+          "image": "https://images.unsplash.com/photo-1604762524889-3e2fcc145683?q=80&w=1471&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Outdoor Plants",
+      "subcategories": [
+        {
+          "id": 201,
+          "title": "Garden Shrubs",
+          "desc": "Add structure and greenery to your outdoor garden.",
+          "image": "https://images.unsplash.com/photo-1795417753879-669fae76ab71?q=80&w=1375&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        },
+        {
+          "id": 202,
+          "title": "Flowering Plants",
+          "desc": "Brighten your garden with colourful blooms.",
+          "image": "https://images.unsplash.com/photo-1774516690319-20f4573f70e1?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3Dg"
+        },
+        {
+          "id": 203,
+          "title": "Climbing Plants",
+          "desc": "Create beautiful green walls and natural outdoor shade.",
+          "image": "https://images.unsplash.com/photo-1727721002221-d257f020c757?q=80&w=701&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Flower Pots",
+      "subcategories": [
+        {
+          "id": 301,
+          "title": "Ceramic Pots",
+          "desc": "Elegant ceramic pots for stylish plant displays.",
+          "image": "https://images.unsplash.com/photo-1520408222757-6f9f95d87d5d?q=80&w=1280&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        },
+        {
+          "id": 302,
+          "title": "Hanging Pots",
+          "desc": "Make use of vertical spaces with beautiful hanging pots.",
+          "image": "https://images.unsplash.com/photo-1566756318563-126c85b75f8d?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        },
+        {
+          "id": 303,
+          "title": "Minimalist Pots",
+          "desc": "Simple and modern pots for contemporary spaces.",
+          "image": "https://images.unsplash.com/photo-1463320898484-cdee8141c787?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Fertilizers",
+      "subcategories": [
+        {
+          "id": 401,
+          "title": "Organic Fertilizers",
+          "desc": "Natural nutrients to support healthy plant growth.",
+          "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        },
+        {
+          "id": 402,
+          "title": "Liquid Fertilizers",
+          "desc": "Easy-to-apply nutrients for your everyday plant care.",
+          "image": "https://plus.unsplash.com/premium_photo-1772553897835-abb4ec8b1c3b?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        }
+      ]
+    }
+  ]
+  
