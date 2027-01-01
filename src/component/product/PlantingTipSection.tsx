@@ -89,13 +89,15 @@ const PlantingTipSection = ({
     categoryIds = []
 }: PlantingTipSectionProps) => {
 
-    const tips = categoryIds
-        .map((id) => usageTips[id])
-        .find((categoryTips) => categoryTips) || [];
-
-    const isPlant = [1, 2].includes(
-        categoryIds.find((id) => usageTips[id]) 
+    const selectedCategoryId = categoryIds.find(
+        (id) => usageTips[id]
     );
+
+    const tips = selectedCategoryId
+        ? usageTips[selectedCategoryId]
+        : [];
+
+    const isPlant = [1, 2].includes(selectedCategoryId ?? 0);
 
     return (
         <div className="flex flex-col gap-5">

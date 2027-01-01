@@ -119,14 +119,16 @@ const ProductOverviewSection = ({
     categoryIds = []
 }: ProductOverviewSectionProps) => {
 
-    const specs = categoryIds
-        .map((id) => productSpecs[id])
-        .find((categorySpecs) => categorySpecs) || [];
-
-    const isPlant = [1, 2].includes(
-        categoryIds.find((id) => productSpecs[id]) 
+    const selectedCategoryId = categoryIds.find(
+        (id) => productSpecs[id]
     );
-
+    
+    const specs = selectedCategoryId
+        ? productSpecs[selectedCategoryId]
+        : [];
+    
+    const isPlant = [1, 2].includes(selectedCategoryId ?? 0);
+    
     return (
         <div className="flex flex-col gap-5">
             <h1 className="text-2xl font-bold">
